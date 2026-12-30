@@ -655,6 +655,48 @@ body .kpi .number .unit{margin-left:4px!important;display:inline-block}
 /* More breathing room between profile circle and name, on both sides. */
 :root body .shell .transfer .from,:root body .shell .transfer .to{column-gap:11px!important}
 @media(max-width:380px){:root body .shell .transfer .from,:root body .shell .transfer .to{column-gap:8px!important}}
+</style><style id="eh-premium-blue-v3">
+/* Premium Blue: restrained visual refinement, no changes to data or calculation code. */
+:root{--bg:#eef3fa;--panel:#fff;--panel2:#f5f8fd;--ink:#17243a;--muted:#64748b;--line:#d9e3f1;--accent:#1d4e9b;--accent2:#e7effc;--shadow:0 5px 19px rgba(21,57,112,.075);--ok:#16733e;--bad:#b42318;--okbg:#e5f5ea;--badbg:#fdeae8}
+body{background:linear-gradient(180deg,#eaf1fa 0%,#f2f5fa 380px,#eef3fa 100%)}
+:root body .shell header.topbar{background:linear-gradient(125deg,#103572,#1e52a4 75%,#225dc0)!important;box-shadow:0 8px 22px #123d7930!important;border-radius:17px!important}
+:root body .shell header.topbar .logo{background:#ffffff24!important;box-shadow:inset 0 0 0 1px #ffffff44!important}
+:root body .shell header.topbar .actions .iconbtn:not(#addExpenseBtn){background:#ffffff20!important;box-shadow:none!important}
+:root body .shell header.topbar .actions .iconbtn:hover{background:#ffffff35!important}
+:root body .shell header.topbar .eh-header-cycle .select{border:1px solid #ffffffa6!important;box-shadow:0 2px 6px #061b3d18!important;font-weight:750!important}
+:root body .shell header.topbar #ehLanguage{background:#092b64a6!important;border:1px solid #ffffff5a!important}
+:root body .shell .kpis{gap:10px!important;margin-bottom:12px!important}
+:root body .shell .kpi{border:1px solid #d6e2f1!important;border-radius:15px!important;box-shadow:0 5px 16px #173f7510!important;padding:12px 13px!important}
+:root body .shell .kpi:first-child{background:linear-gradient(135deg,#153d81,#245bc0)!important;border-color:transparent!important}
+:root body .shell .kpi .number{font-size:clamp(19px,5.4vw,25px)!important;letter-spacing:-.6px!important;margin:5px 0 2px!important}
+:root body .shell .kpi .label{font-size:9.5px!important;letter-spacing:.035em!important}
+:root body .shell .dashboard .panel{background:#fff;border:1px solid #d8e2ef;border-radius:18px!important;box-shadow:var(--shadow);padding:15px!important}
+:root body .shell .panelhead h2{font-size:17px!important;letter-spacing:-.4px!important}
+:root body .shell .panelhead .tag{background:#f4f7fc;color:#50627c;border:1px solid #d9e3f1;border-radius:9px;padding:6px 9px}
+:root body .shell .memberslist .member{background:#f7f9fd!important;border:1px solid #dbe4f0!important;border-radius:13px!important;min-height:54px!important;box-shadow:0 2px 6px #183c7010}
+:root body .shell .member .avatar{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--ringc,#c8d6e8)!important}
+:root body .shell .mbar{height:3px!important;background:#d9e2ef!important;max-width:105px!important}
+:root body .shell .mbar b{background:linear-gradient(90deg,#17458e,#6797ed)!important}
+:root body .shell .member .m-net.pay{background:#fdeae8!important;color:#ad281e!important;border-radius:7px;padding:3px 4px;text-align:center!important}
+:root body .shell .member .m-net.receive{background:#e6f5eb!important;color:#166b3b!important;border-radius:7px;padding:3px 4px;text-align:center!important}
+:root body .shell .transfer{background:#f7f9fd!important;border:1px solid #dce5f1!important;border-radius:12px!important;box-shadow:0 2px 6px #163c6b0c;min-height:46px!important}
+:root body .shell .transfer .tav{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--bad)!important}
+:root body .shell .transfer .to .tav{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--ok)!important}
+:root body .shell .transfer>strong{background:#e6eefc!important;color:#184687!important;border-radius:8px!important;padding:5px 7px!important}
+:root body .shell .panel .panelhead .chev{background:#e8effb!important;border-radius:10px!important}
+:root body .shell .panel.collapsible:not(.collapsed)>:not(.panelhead){animation:ehReveal .18s ease-out both}
+@keyframes ehReveal{from{opacity:.5;transform:translateY(-3px)}to{opacity:1;transform:none}}
+:root body .shell .addbar .btn{background:linear-gradient(120deg,#153b7e,#2862c6)!important;box-shadow:0 7px 18px #143b7950!important;height:49px!important}
+:root[data-theme=dark]{--bg:#0b1426;--panel:#14223b;--panel2:#1b2c48;--ink:#e8effb;--muted:#a8b7cf;--line:#304564;--accent:#8eb6ff;--accent2:#253b60;--shadow:0 6px 18px #0005}
+:root[data-theme=dark] body .shell .dashboard .panel,:root[data-theme=dark] body .shell .kpi:not(:first-child){background:#14223b!important;border-color:#304564!important;color:#e8effb!important}
+:root[data-theme=dark] body .shell .memberslist .member,:root[data-theme=dark] body .shell .transfer{background:#1b2c48!important;border-color:#304564!important;color:#e8effb!important}
+:root[data-theme=dark] body .shell .panelhead .tag{background:#253b60!important;color:#d4e2fb!important;border-color:#3b5276!important}
+:root[data-theme=dark] body .shell .member .m-net.pay{background:#4b2429!important;color:#ff9c91!important}
+:root[data-theme=dark] body .shell .member .m-net.receive{background:#173f35!important;color:#85e7ad!important}
+:root[data-theme=dark] body .shell .transfer>strong{background:#253b60!important;color:#cde0ff!important}
+:root[data-theme=dark] body .shell .mbar{background:#304564!important}
+@media(max-width:380px){:root body .shell .dashboard .panel{padding:12px!important}:root body .shell .kpi{padding:10px!important}:root body .shell .kpi .number{font-size:19px!important}}
+@media(prefers-reduced-motion:reduce){:root body .shell .panel.collapsible:not(.collapsed)>:not(.panelhead){animation:none!important}}
 </style></head>
 <body data-theme="studio" class="studio">
 <div class="shell">
@@ -1057,4 +1099,4 @@ if(mm&&!mm.children.length)mm.innerHTML='<div class="skel skelrow"></div>'.repea
  function move(delta){const {max,step}=metrics();index=Math.max(0,Math.min(max,index+delta));track.scrollTo({left:index*step,behavior:'smooth'});update();}
  prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));track.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);new MutationObserver(update).observe(track,{childList:true});update();
 })();
-</script><script id="eh-move-cycle-into-header">(function(){const bar=document.querySelector('.topbar'),cycle=document.querySelector('.pagehead .cyclebox');if(bar&&cycle){cycle.classList.add('eh-header-cycle');bar.appendChild(cycle);}})();</script></body></html>
+</script><script id="eh-move-cycle-into-header">(function(){const bar=document.querySelector('.topbar'),cycle=document.querySelector('.pagehead .cyclebox');if(bar&&cycle){cycle.classList.add('eh-header-cycle');bar.appendChild(cycle);}})();</script><script id="eh-loading-feedback-v3">(function(){const dot=document.getElementById('sourceDot'),text=document.getElementById('sourceText');if(!dot||!text)return;const label=document.createElement('span');label.id='eh-loading-label';label.style.cssText='font-size:10px;color:var(--muted);margin-left:5px';dot.insertAdjacentElement('afterend',label);const obs=new MutationObserver(()=>{label.textContent=dot.classList.contains('loading')?'Updating data…':''});obs.observe(dot,{attributes:true,attributeFilter:['class']});label.textContent=dot.classList.contains('loading')?'Updating data…':'';})();</script></body></html>
