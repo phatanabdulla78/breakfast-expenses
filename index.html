@@ -580,6 +580,81 @@ button:active,.btn:active,.member:active{transform:scale(.97)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 /* report-free print safety */
 @media print{.spark{break-inside:avoid}}
+/* compact summary boxes */
+body .kpi{padding:9px 12px!important;border-radius:13px!important;min-height:0!important}
+body .kpi .label{font-size:9.5px!important;letter-spacing:.04em}
+body .kpi .number{font-size:19px!important;margin:3px 0 1px!important;line-height:1.15}
+body .kpi .number .unit{font-size:11px!important;margin-left:3px}
+body .kpi .sub{font-size:10.5px!important;line-height:1.25}
+body .kpis{gap:8px!important;margin-bottom:10px!important}
+@media(max-width:700px){body .kpi,body .kpi:nth-child(n+3){flex:0 0 46%!important}body .kpi .label .icon{width:14px;height:14px}}
+body .kpi .label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:9px!important}
+body .kpi .number .unit{margin-left:4px!important;display:inline-block}
+@media(max-width:700px){body .kpi .label .icon{display:none!important}}
+</style><style id="eh-targeted-mobile-fixes">
+/* Align avatar circles at identical fixed positions across settlement rows. */
+.transfer .from,.transfer .to{display:grid!important;grid-template-columns:26px minmax(0,1fr)!important;column-gap:7px!important;align-items:center!important;justify-content:initial!important;text-align:left!important;min-width:0!important;white-space:normal!important}
+.transfer .from .tav,.transfer .to .tav{grid-column:1!important;grid-row:1!important;width:26px!important;height:26px!important;margin:0!important}
+.transfer .from,.transfer .to{overflow-wrap:anywhere!important}
+.transfer .from .m-small,.transfer .to .m-small{display:none!important}
+.transfer{grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr) auto!important;gap:5px!important}
+.transfer .arrow{justify-self:center!important}
+.transfer>strong{min-width:0!important;padding:3px 6px!important;font-size:11px!important}
+@media(max-width:380px){.transfer .from,.transfer .to{grid-template-columns:22px minmax(0,1fr)!important;gap:5px!important;font-size:11px!important}.transfer .tav{width:22px!important;height:22px!important}.transfer{gap:3px!important}}
+/* Compact controls below the existing mobile KPI swipe strip. */
+.eh-slider-controls{display:none;align-items:center;justify-content:center;gap:12px;margin:-5px 0 12px}
+.eh-slider-controls button{width:30px;height:27px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--accent);font-size:20px;line-height:1}
+.eh-slider-controls button:disabled{opacity:.3}
+.eh-slider-dots{display:flex;gap:6px;align-items:center}.eh-slider-dots i{width:6px;height:6px;border-radius:50%;background:var(--line)}.eh-slider-dots i.on{background:var(--accent);width:8px;height:8px}
+@media(max-width:700px){.eh-slider-controls{display:flex}}
+</style><style id="eh-header-divider-removal-final">
+/* Remove header separator and reclaim its vertical space. */
+.topbar::before,.topbar::after{content:none!important;display:none!important;border:0!important}
+.topbar #subtitle,.topbar .brandmeta#subtitle{border-top:0!important;padding-top:0!important;margin-top:0!important}
+.topbar{row-gap:2px!important;padding-bottom:7px!important}
+.topbar #ehLanguage{margin-top:0!important;transform:none!important}
+</style><style id="eh-header-final-strong-override">
+:root body .shell header.topbar{min-height:0!important;padding:9px 11px 8px!important;row-gap:0!important;grid-template-areas:"identity icons" "dates language"!important;align-items:center!important}
+:root body .shell header.topbar::before,:root body .shell header.topbar::after{content:none!important;display:none!important;border:0!important}
+:root body .shell header.topbar #subtitle{border:0!important;border-top:0!important;margin:0!important;padding:1px 0 0!important;line-height:1.25!important;align-self:center!important}
+:root body .shell header.topbar #ehLanguage{margin:0!important;transform:none!important;align-self:center!important}
+</style><style id="eh-cycle-in-header">
+/* Replace duplicate header dates with the cycle selector, in the marked header location. */
+:root body .shell header.topbar #subtitle{display:none!important}
+:root body .shell .pagehead{display:none!important}
+:root body .shell header.topbar{grid-template-areas:"identity icons" "cycle cycle" "language language"!important;row-gap:8px!important;padding:10px 11px!important}
+:root body .shell header.topbar #ehLanguage{grid-area:language!important;position:static!important;display:flex!important;justify-self:end!important;align-self:center!important;transform:none!important;margin:0!important}
+:root body .shell header.topbar .eh-header-cycle{grid-area:cycle!important;display:flex!important;align-items:center!important;gap:6px!important;width:100%!important;min-width:0!important}
+:root body .shell header.topbar .eh-header-cycle .select{flex:1!important;min-width:0!important;width:100%!important;height:39px!important;min-height:39px!important;background:#fff!important;color:#142b50!important;border-radius:9px!important}
+:root body .shell header.topbar .eh-header-cycle .btn{flex:0 0 38px!important;width:38px!important;height:39px!important;background:rgba(255,255,255,.15)!important;color:#fff!important;border:1px solid rgba(255,255,255,.3)!important;border-radius:9px!important;padding:0!important;justify-content:center!important}
+</style><style id="eh-cycle-language-one-row">
+/* Compact selector and language control in one header row. */
+:root body .shell header.topbar{grid-template-columns:minmax(0,1fr) 78px!important;grid-template-areas:"identity icons" "cycle language"!important;column-gap:6px!important;row-gap:5px!important;padding:9px 10px!important;min-height:0!important}
+:root body .shell header.topbar .eh-header-cycle{grid-area:cycle!important;min-width:0!important;width:100%!important;gap:3px!important;flex-wrap:nowrap!important}
+:root body .shell header.topbar .eh-header-cycle .btn{flex:0 0 26px!important;width:26px!important;min-width:26px!important;height:32px!important;font-size:12px!important}
+:root body .shell header.topbar .eh-header-cycle .select{min-width:0!important;width:100%!important;height:32px!important;min-height:32px!important;padding:5px 19px 5px 7px!important;font-size:11px!important;text-overflow:ellipsis!important}
+:root body .shell header.topbar #ehLanguage{grid-area:language!important;display:flex!important;position:static!important;justify-self:end!important;align-self:center!important;transform:none!important;margin:0!important;width:74px!important;min-width:74px!important;height:28px!important;min-height:28px!important}
+:root body .shell header.topbar #ehLanguage span{min-width:30px!important}
+@media(max-width:380px){:root body .shell header.topbar{grid-template-columns:minmax(0,1fr) 70px!important;column-gap:4px!important}:root body .shell header.topbar #ehLanguage{width:70px!important;min-width:70px!important}}
+</style><style id="eh-two-cards-and-whatsapp-fix">
+/* Keep all three header actions, including WhatsApp, inside the blue card. */
+:root body .shell header.topbar{grid-template-columns:minmax(0,1fr) 105px!important;column-gap:5px!important;overflow:visible!important}
+:root body .shell header.topbar .actions{width:105px!important;min-width:0!important;max-width:105px!important;display:flex!important;flex-wrap:nowrap!important;gap:3px!important;justify-content:flex-end!important;align-items:center!important}
+:root body .shell header.topbar .actions .iconbtn:not(#addExpenseBtn){width:31px!important;min-width:31px!important;height:31px!important;flex:0 0 31px!important}
+:root body .shell header.topbar .export-wrap{flex:0 0 31px!important;width:31px!important;min-width:31px!important}
+:root body .shell header.topbar #exportMenuBtn{width:31px!important;min-width:31px!important;height:31px!important;padding:0!important}
+:root body .shell header.topbar .brand{min-width:0!important}
+:root body .shell header.topbar .brandname{font-size:clamp(14px,4vw,18px)!important;white-space:nowrap!important}
+:root body .shell header.topbar #ehLanguage{justify-self:end!important}
+/* Two KPI cards only, no swipe, arrows or dots. */
+:root body .shell .kpis{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;overflow:visible!important;scroll-snap-type:none!important;gap:9px!important;margin:0 0 12px!important;padding:0!important}
+:root body .shell .kpis .kpi{display:block!important;min-width:0!important;flex:none!important;scroll-snap-align:none!important}
+:root body .shell .kpis .kpi:nth-child(n+3){display:none!important}
+:root body .shell .eh-slider-controls{display:none!important}
+</style><style id="eh-transfer-avatar-name-gap">
+/* More breathing room between profile circle and name, on both sides. */
+:root body .shell .transfer .from,:root body .shell .transfer .to{column-gap:11px!important}
+@media(max-width:380px){:root body .shell .transfer .from,:root body .shell .transfer .to{column-gap:8px!important}}
 </style></head>
 <body data-theme="studio" class="studio">
 <div class="shell">
@@ -890,14 +965,15 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const prev={};
 function av(n){return PHOTOS[n]?`<img src="${PHOTOS[n]}" alt="">`:safe(String(n).slice(0,2).toUpperCase())}
 function countUp(el,key){
-  const t=el.textContent.trim();const m=t.match(/^(-?[\d,]+\.\d+)(.*)$/);if(!m)return;
-  const to=parseFloat(m[1].replace(/,/g,'')),dec=m[1].split('.')[1].length,suffix=m[2];
+  const tn=[...el.childNodes].find(n=>n.nodeType===3);if(!tn)return;
+  const t=tn.textContent.trim();const m=t.match(/^(-?[\d,]+\.\d+)$/);if(!m)return;
+  const to=parseFloat(m[1].replace(/,/g,'')),dec=m[1].split('.')[1].length;
   const from=prev[key]===undefined?0:prev[key];prev[key]=to;
   if(reduce||from===to)return;
   const t0=performance.now(),dur=650;
   (function step(now){const k=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-k,3);
-    el.textContent=(from+(to-from)*e).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suffix;
-    if(k<1)requestAnimationFrame(step);else el.textContent=m[1]+suffix;})(t0);
+    tn.textContent=(from+(to-from)*e).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});
+    if(k<1)requestAnimationFrame(step);else tn.textContent=m[1];})(t0);
 }
 function spark(s){
   let box=document.getElementById('spark');
@@ -969,4 +1045,16 @@ if(mm&&!mm.children.length)mm.innerHTML='<div class="skel skelrow"></div>'.repea
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup,{once:true});else setup();
 })();
-</script></body></html>
+</script><script id="eh-targeted-slider-controls">
+(function(){
+ const track=document.getElementById('kpis');if(!track)return;
+ const wrap=document.createElement('div');wrap.className='eh-slider-controls';wrap.innerHTML='<button type="button" aria-label="Previous summary card" class="eh-prev">&#8249;</button><span class="eh-slider-dots" aria-label="Slider position"></span><button type="button" aria-label="Next summary card" class="eh-next">&#8250;</button>';
+ track.insertAdjacentElement('afterend',wrap);
+ const prev=wrap.querySelector('.eh-prev'),next=wrap.querySelector('.eh-next'),dots=wrap.querySelector('.eh-slider-dots');
+ let index=0;
+ function metrics(){const cards=[...track.querySelectorAll('.kpi')];return {cards,max:Math.max(0,Math.ceil((track.scrollWidth-track.clientWidth)/Math.max(1,cards[1]?.offsetLeft-cards[0]?.offsetLeft||1))),step:cards[1]?.offsetLeft-cards[0]?.offsetLeft||track.clientWidth};}
+ function update(){const {max,step}=metrics();index=Math.max(0,Math.min(max,Math.round(track.scrollLeft/Math.max(1,step))));dots.innerHTML=Array.from({length:max+1},(_,i)=>'<i class="'+(i===index?'on':'')+'"></i>').join('');prev.disabled=index===0;next.disabled=index===max;}
+ function move(delta){const {max,step}=metrics();index=Math.max(0,Math.min(max,index+delta));track.scrollTo({left:index*step,behavior:'smooth'});update();}
+ prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));track.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);new MutationObserver(update).observe(track,{childList:true});update();
+})();
+</script><script id="eh-move-cycle-into-header">(function(){const bar=document.querySelector('.topbar'),cycle=document.querySelector('.pagehead .cyclebox');if(bar&&cycle){cycle.classList.add('eh-header-cycle');bar.appendChild(cycle);}})();</script></body></html>
